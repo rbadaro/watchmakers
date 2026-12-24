@@ -1,0 +1,65 @@
+slug: speake-marin
+name: Speake-Marin
+type: brand
+people:
+  - Peter Speake-Marin
+  - Christelle Rosnoblet
+aliases:
+  - Speake Marin
+tier: M
+tier_note: proprietary SMA calibres via Le Cercle des Horlogers
+scores:
+  A: 4
+  M:
+    - 3.5
+    - 4
+status: active
+location: Geneva
+country: Switzerland
+founded: 2002
+movement_making: partial
+website: https://speake-marin.com/
+instagram: speakemarin
+price:
+  text: 'Ripples Dune Date: CHF 25,400 excl. taxes; Ripples Skeleton: CHF 32,400 excl. taxes; Ripples Gold: CHF 35,200 excl. taxes'
+models:
+  - name: Ripples Dune Date
+    calibre: SMA03-TD
+    prices:
+      - text: excl. taxes
+        amount: 25400
+        currency: CHF
+    status: current
+  - name: Ripples Skeleton
+    calibre: SMA07
+    years:
+      introduced: 2024
+    production:
+      note: ultra-thin automatic skeleton, 3.25 mm calibre, integrated micro-rotor, 5 Hz
+    prices:
+      - text: excl. taxes
+        amount: 32400
+        currency: CHF
+    status: current
+  - name: Ripples Gold
+    calibre: SMA03-T
+    prices:
+      - text: excl. taxes
+        amount: 35200
+        currency: CHF
+    status: current
+sources:
+  - https://speake-marin.com/pages/history
+  - https://speake-marin.com/products/ripples-dune-date-403mm
+  - https://speake-marin.com/products/ripples-skeleton-403mm
+  - https://speake-marin.com/products/ripples-gold-403mm
+  - https://monochrome-watches.com/first-look-speake-marin-one-two-openworked-sandblasted-red-gold-titanium-live-pics-specs-price/
+last_verified: '2026-12-24'
+added: '2026-12-24'
+updated: '2026-12-24'
+body: |-
+  Founded in 2002 by English watchmaker Peter Speake-Marin and led since 2012 by owner and chief executive Christelle Rosnoblet. Peter left in 2017, so the modern house is a brand and manufacture project rather than a founder-led atelier.
+
+  Since 2014 to 2015 the strategy has been proprietary SMA calibres developed and assembled in the Neuchatel area through Le Cercle des Horlogers, in which Rosnoblet invested and became a shareholder. The signature is the small seconds at 1:30 around an integrated micro-rotor, carried from One&Two into Ripples and the ultra-thin SMA07 skeleton.
+
+  Tier M fits: a real independent manufacture story, but authorship is collaborative and physical manufacture sits in a related specialist atelier rather than wholly inside Speake-Marin itself.
