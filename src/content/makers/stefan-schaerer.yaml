@@ -1,0 +1,41 @@
+slug: stefan-schaerer
+name: Stefan Schaerer
+type: individual
+people:
+  - Stefan Schaerer
+aliases:
+  - Schaerer Watches
+tier: D
+scores:
+  A: [4, 4.5]
+  M: 5
+status: active
+location: Grenchen
+country: Switzerland
+movement_making: full_inhouse
+production_per_year: 4
+instagram: schaerer_watches
+price:
+  text: 'Pyramis Sapphire Blue first series: CHF 35,000 excluding VAT, 12 pieces, fully allocated'
+models:
+  - name: Pyramis Sapphire Blue
+    production:
+      series_total: 12
+      note: 39.5mm by 8.2mm steel, hand-wound movement of his own design, in-house case, guilloché dial and hands
+    prices:
+      - text: excluding VAT
+        amount: 35000
+        currency: CHF
+    status: sold_out
+sources:
+  - https://thetimeproduction.com/schaerer-pyramis-sapphire-blue-watch-review/
+  - https://independentwatchmaking.com/makers/schaerer/
+last_verified: '2026-12-30'
+added: '2026-12-30'
+updated: '2026-12-30'
+body: |-
+  Stefan Schaerer trained in Grenchen and worked in watch assembly, quality management and product development before going independent in 2022. He documented the making of his first watch on Instagram for years before revealing it, and the Pyramis Sapphire Blue was shown at Geneva Watch Days in 2026.
+
+  The independence is near-total. The 39.5mm by 8.2mm steel case, the silver guilloché dial, the hands and the hand-wound movement are all made in his workshop, with 14k gold train wheels and a balance carrying four 18k gold weights. He built his own guilloché machine and his own Côtes de Genève machine rather than outsource the work. Over 97% of each watch is his; hairspring, jewels, crystal and gasket are bought in.
+
+  Why Tier D and A4-4.5 / M5: a classical time-only architecture keeps authorship below the complication inventors, but the manufacture score is at the ceiling. At about four watches a year, with the 12-piece first series at CHF 35,000 excluding VAT fully allocated, this is first commercial generation at sane money for the handwork. The next series is the entry point.

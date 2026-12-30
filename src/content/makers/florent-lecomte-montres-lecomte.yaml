@@ -1,0 +1,50 @@
+slug: florent-lecomte-montres-lecomte
+name: Florent Lecomte (Montres Lecomte)
+type: individual
+people:
+  - Florent Lecomte
+aliases:
+  - Montres Lecomte
+  - Lecomte
+tier: D
+scores:
+  A: [3.5, 4]
+  M: [4, 4.5]
+status: active
+location: Morteau
+country: France
+founded: 2020
+movement_making: partial
+production_per_year: 10
+instagram: montres_lecomte
+price:
+  text: 'Historical release prices only: Series 1 about EUR 4,000 and Series 2 about EUR 10,000 in 2022; no current published price, enquiries via Instagram'
+models:
+  - name: Series 1
+    production:
+      note: open-worked 41mm steel, calibre extensively redesigned from Unitas 6498 architecture; sources disagree on 5 or 10 pieces
+    status: sold_out
+  - name: Series 2 Régulateur
+    years:
+      introduced: 2022
+    production:
+      series_total: 12
+      note: first proprietary Lecomte balance wheel, 300 to 400 hours per watch
+    status: sold_out
+  - name: Series 3
+    production:
+      note: jumping hour and retrograde minutes, hand-finished by Philippe Narbel
+    status: current
+sources:
+  - https://independentwatchmaking.com/makers/lecomte/
+  - https://www.acollectedman.com/collections/florent-lecomte/products/florent-lecomte-series-2-calibre-6498
+  - https://timeandtidewatches.com/best-french-watch-brands/
+last_verified: '2026-12-30'
+added: '2026-12-30'
+updated: '2026-12-30'
+body: |-
+  Florent Lecomte is the Morteau teacher behind a generation of French independents. An industrial designer who arrived at the Lycée Edgar Faure in 2006 knowing nothing about watches, he was trained by Thierry Ducret, became a professor of mechanical watches with complications, and taught both Rémy Cools and Théo Auffret. His own watches began in the 2020 lockdown, made alone in a home workshop with no employees.
+
+  The numbered series escalate deliberately. Series 1 reworked Unitas 6498 architecture into an open-worked, 18th-century French idiom. Series 2 added his own proprietary balance wheel, designed and made from scratch, at 300 to 400 hours per watch. Series 3 adds a jumping hour and retrograde minutes, hand-finished by Philippe Narbel. Design, component manufacture, decoration and assembly are his, with only some finishing subcontracted and disclosed.
+
+  Why Tier D and A3.5-4 / M4-4.5: the Unitas architecture caps movement authorship, but the proprietary balance, complications and near-total in-house making are far beyond base-calibre decoration. Release prices in 2022 were strikingly low for the handwork, about EUR 4,000 for Series 1 and EUR 10,000 for Series 2, and a piece unique later resold through A Collected Man at EUR 38,000. At about 10 watches a year alongside teaching, this is first commercial generation with a real collector following already forming.

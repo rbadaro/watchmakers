@@ -1,0 +1,66 @@
+slug: theo-auffret
+name: Théo Auffret
+type: individual
+people:
+  - Théo Auffret
+aliases:
+  - Auffret Paris
+tier: C
+tier_note: Bordering Tier B after 2026 auction results; deliberately excluded from early-entry shortlists as already discovered
+scores:
+  A: [4.5, 5]
+  M: [3.5, 4]
+status: active
+location: Paris
+country: France
+founded: 2019
+movement_making: partial
+website: https://auffret-paris.com
+instagram: theo_auffret
+price:
+  text: 'Giverny 36mm time-only about EUR 70,000 retail, 5 pieces for 2026 and 10 for 2027; earlier souscription prices are historical'
+models:
+  - name: Tourbillon à Paris Subscription
+    years:
+      introduced: 2019
+      until: 2023
+    production:
+      series_total: 15
+      note: EUR 108,000 excluding VAT at launch, same price in any metal
+    status: discontinued
+  - name: Tourbillon Grand Sport
+    years:
+      introduced: 2022
+    production:
+      series_total: 4
+      note: EUR 128,000 before taxes at launch
+    status: sold_out
+  - name: Giverny
+    years:
+      introduced: 2025
+    production:
+      per_year: 10
+      note: 36mm time-only, 5 pieces scheduled for 2026 and 10 for 2027
+    prices:
+      - amount: 70000
+        currency: EUR
+    status: current
+awards:
+  - year: 2018
+    name: F.P. Journe Young Talent Competition
+    result: winner
+    models:
+      - Tourbillon à Paris
+sources:
+  - https://www.hodinkee.com/articles/one-to-watch-theo-auffret
+  - https://monochrome-watches.com/introducing-the-tourbillon-grand-sport-is-the-stunning-follow-up-to-theo-auffrets-break-out-piece-specs-price/
+  - https://www.phillips.com/detail/auffret-paris/238800
+last_verified: '2026-12-30'
+added: '2026-12-30'
+updated: '2026-12-30'
+body: |-
+  Théo Auffret, born 1995, trained at the Lycée Edgar Faure in Morteau under Florent Lecomte, then apprenticed to Jean-Baptiste Viot in Paris. His Tourbillon à Paris prototype, designed on pen and paper and largely hand-made after hours on Viot's machines, won the F.P. Journe Young Talent Competition in 2018, the same year as Rémy Cools. He chose to build his practice in Paris rather than move to Switzerland.
+
+  The souscription Tourbillon à Paris ran to 15 pieces at EUR 108,000 excluding VAT, followed by the four-piece Grand Sport at EUR 128,000 before taxes and the 36mm time-only Giverny from 2025 at about EUR 70,000. Specialist suppliers make most production components, with adjustment, finishing and assembly in-house, which is why the manufacture score sits below the one-man purists despite the hand finishing.
+
+  Why Tier C bordering B, A4.5-5 / M3.5-4: the movement authorship and design language are his, and discovery has emphatically happened. A Giverny prototype made CHF 571,500 at Phillips Geneva in May 2026 and Tourbillon à Paris No. 18 made HK$12,192,000 at Phillips Hong Kong in November 2026, nearly seven times high estimate. He belongs on the map for completeness, but not on an early-entry shortlist.
