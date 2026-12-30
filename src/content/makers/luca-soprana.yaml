@@ -1,0 +1,64 @@
+slug: luca-soprana
+name: Luca Soprana
+type: individual
+people:
+  - Luca Soprana
+aliases:
+  - Atelier SMA
+  - Derek Pratt
+tier: D
+tier_note: Bordering Tier C; discovery already happening after GPHG 2025 finalist slot
+scores:
+  A: [4.5, 5]
+  M: [4.5, 5]
+status: active
+location: Vaumarcus
+country: Switzerland
+movement_making: full_inhouse
+production_per_year: 10
+website: https://sopranawatches.com
+instagram: lucasoprana
+price:
+  text: 'Time Only CHF 68,000 steel excluding taxes, sold out with waiting list; Derek Pratt Remontoir from CHF 135,000 plus taxes'
+models:
+  - name: Time Only LSTO
+    calibre: LSTO
+    production:
+      per_year: 10
+      note: 38.8mm by 9.9mm, in-house Breguet overcoil hairspring, all versions sold out
+    prices:
+      - text: steel, excluding taxes
+        amount: 68000
+        currency: CHF
+      - text: rose gold or platinum, excluding taxes
+        amount: 82000
+        currency: CHF
+    status: sold_out
+  - name: Derek Pratt Remontoir d'Égalité
+    calibre: DP07
+    production:
+      note: 41.6mm, GPHG 2025 finalist, allocations paused, waiting list open
+    prices:
+      - text: steel, plus taxes
+        amount: 135000
+        currency: CHF
+    status: sold_out
+awards:
+  - year: 2025
+    name: Grand Prix d'Horlogerie de Genève
+    result: finalist
+    models:
+      - Derek Pratt Remontoir d'Égalité
+sources:
+  - https://independentwatchmaking.com/makers/luca-soprana/
+  - https://sopranawatches.com/derek-pratt
+  - https://deployant.com/live-from-gwd26-luca-soprana-hands-on-with-luca-soprana-and-derek-pratt/
+last_verified: '2026-12-30'
+added: '2026-12-30'
+updated: '2026-12-30'
+body: |-
+  Luca Soprana, born 1974, is a fourth-generation Italian watchmaker who spent decades as the invisible backbone behind other houses' high complications, including Jacob & Co. Astronomia work. Atelier SMA in Vaumarcus is where he finally signs his own name.
+
+  The Time Only is his first own-name watch: hand-wound calibre LSTO designed and made in-house, 12mm free-sprung balance, in-house Breguet overcoil hairspring, most components made by traditional methods including wheels, pinions, hands and hairsprings. Alongside it, the Derek Pratt Remontoir d'Égalité rebuilds Pratt's Reuleaux-triangle constant-force remontoir with the family's blessing; Pratt, a Daniels contemporary who died in 2009, never produced a wristwatch under his own name. The Desder D001 triple-axis tourbillon is also his manufacture.
+
+  Why Tier D bordering C, A4.5-5 / M4.5-5: manufacture depth near the top of the index and only just signing his own name, but the GPHG 2025 finalist slot means discovery is happening. About 10 pieces a year, sold out, waiting list. This is the last window, not the first.

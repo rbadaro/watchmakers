@@ -1,0 +1,44 @@
+slug: frederic-jouvenot
+name: Frédéric Jouvenot
+type: individual
+people:
+  - Frédéric Jouvenot
+tier: C
+scores:
+  A: 4.5
+  M: 4
+status: active
+location: La Chaux-de-Fonds
+country: Switzerland
+founded: 2008
+movement_making: partial
+instagram: fredericjouvenot
+price:
+  text: 'Helios Tradition CHF 65,000 titanium / CHF 88,000 rose gold excluding VAT, 18 pieces a year'
+models:
+  - name: Helios Tradition
+    years:
+      introduced: 2026
+    production:
+      per_year: 18
+      note: 39mm manual wind, animated solar hour display
+    prices:
+      - text: titanium, excluding VAT
+        amount: 65000
+        currency: CHF
+      - text: rose gold, excluding VAT
+        amount: 88000
+        currency: CHF
+    status: current
+sources:
+  - https://watchoverviews.com/frederic-jouvenot-helios-tradition
+  - https://www.europastar.com/time-keeper/1004093745-helios-albedo-a-new-take-on-frederic-jouvenot-s.html
+last_verified: '2026-12-30'
+added: '2026-12-30'
+updated: '2026-12-30'
+body: |-
+  Frédéric Jouvenot, born 1977, took a Swiss Federal Certificate in micro-mechanics in 1998, worked early at Minerva, co-founded the Concepto movement manufacture in 2005 and left in 2008 to found his own brand in La Chaux-de-Fonds.
+
+  The Helios line is built around an animated solar hour display, 100 components and 24 jewels devoted to the hour indication alone, on a patented kinematic system. The Helios Tradition, shown at Watches and Wonders 2026, is 39mm manual wind at 18 pieces a year, CHF 65,000 in titanium and CHF 88,000 in rose gold excluding VAT.
+
+  Why Tier C and A4.5 / M4: original movement authorship and small output, but established since 2008 with retail distribution. A repo gap worth filling, not an early-entry opportunity.

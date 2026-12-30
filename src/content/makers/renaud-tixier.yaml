@@ -1,0 +1,51 @@
+slug: renaud-tixier
+name: Renaud Tixier
+type: duo
+people:
+  - Dominique Renaud
+  - Julien Tixier
+tier: D
+tier_note: Bordering Tier C; veteran-backed with retailer distribution from day one
+scores:
+  A: 4.5
+  M: [4, 4.5]
+status: active
+location: Tolochenaz
+country: Switzerland
+founded: 2024
+movement_making: partial
+production_per_year: 100
+instagram: renaud.tixier
+price:
+  text: 'Monday CHF 79,000 before taxes; Monday Skeleton CHF 129,000 excluding taxes'
+models:
+  - name: Monday
+    years:
+      introduced: 2024
+    production:
+      note: 40.8mm, patented Dancer micro-rotor, fire-enamelled hand-engraved movement; series size reported as 187 pieces, one retailer says 60
+    prices:
+      - text: before taxes
+        amount: 79000
+        currency: CHF
+    status: current
+  - name: Monday Skeleton
+    production:
+      series_total: 15
+      note: 15 per colour
+    prices:
+      - text: excluding taxes
+        amount: 129000
+        currency: CHF
+    status: current
+sources:
+  - https://collectivehorology.com/blogs/articles-reviews/in-depth-renaud-tixier-monday-reconceiving-the-micro-rotor-and-independent-watchmaking
+last_verified: '2026-12-30'
+added: '2026-12-30'
+updated: '2026-12-30'
+body: |-
+  Renaud Tixier, founded in Tolochenaz in 2024, pairs Dominique Renaud, co-founder of Renaud & Papi, with Julien Tixier. The Monday runs an in-house calibre with a patented Dancer micro-rotor in a 40.8mm case, its movement fire-enamelled and hand-engraved with 187 inward angles. Tixier made all movement components himself by hand in the prototype phase and is responsible for finishing; the case comes from a top supplier.
+
+  Planned volume is around 100 watches a year, pre-sold, at CHF 79,000 before taxes for the Monday and CHF 129,000 excluding taxes for the Skeleton. Series size for the Monday is reported as 187 pieces over about three years, though one retailer summary says 60; the figures conflict.
+
+  Why Tier D bordering C, A4.5 / M4-4.5: authorship and finishing are strong, but this is veteran-backed with retailer distribution and a high price from day one. Early as a brand, not early as a discovery.
