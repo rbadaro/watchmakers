@@ -1,0 +1,42 @@
+slug: samuel-gillioz
+name: Samuel Gillioz
+type: individual
+people:
+  - Samuel Gillioz
+aliases:
+  - S. Gillioz
+tier: D
+scores:
+  A: [4, 4.5]
+  M: [3.5, 4]
+status: active
+location: Geneva
+country: Switzerland
+founded: 2025
+movement_making: partial
+instagram: s_gillioz_watches
+price:
+  text: 'Jumping Regulator: CHF 60,000 excluding taxes, souscription, delivery about three years'
+models:
+  - name: Jumping Regulator
+    years:
+      introduced: 2025
+    production:
+      note: 39mm titanium, jumping hours and retrograde minutes, first 15 sold by souscription before the prototype was assembled
+    prices:
+      - text: excluding taxes
+        amount: 60000
+        currency: CHF
+    status: current
+sources:
+  - https://thetimeproduction.com/s-gillioz-jumping-regulator-watch-review/
+  - https://www.europastar.com/time-keeper/1004116346-discovering-samuel-gillioz-s-new-regulator-watch.html
+last_verified: '2026-12-30'
+added: '2026-12-30'
+updated: '2026-12-30'
+body: |-
+  Samuel Gillioz trained at the Geneva School of Watchmaking and worked at Vacheron Constantin's Les Cabinotiers before founding Kauri Watches in 2019. His own-name haute horlogerie brand, S. Gillioz, launched in early 2025.
+
+  The Jumping Regulator is a 39mm titanium watch with instantaneous jumping hours, 220-degree retrograde minutes and small seconds, 157 components and up to 80 hours of reserve. The first 15 were sold by souscription before the prototype was assembled, and the watch was presented at Watches and Wonders 2026. Gillioz personally does design, prototyping, finishing and assembly in Geneva, with specialist suppliers making certain components.
+
+  Why Tier D and A4-4.5 / M3.5-4: a textbook first souscription run from a Les Cabinotiers alumnus, still direct and small. CHF 60,000 excluding taxes, payable in instalments with delivery around three years, is the patron-stage pattern in commercial form.

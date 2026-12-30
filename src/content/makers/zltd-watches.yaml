@@ -1,0 +1,57 @@
+slug: zltd-watches
+name: ZLTD Watches
+type: duo
+people:
+  - Z.L. Toh
+  - Rafal Dzwonek
+tier: D
+scores:
+  A: [3, 3.5]
+  M: [3, 3.5]
+status: active
+location: Singapore and Calgary
+movement_making: partial
+website: https://www.zltdwatches.com
+instagram: zltdwatches
+price:
+  text: 'Series 2 USD 7,500 excluding taxes, all spoken for; Series Zero for 2027'
+models:
+  - name: Series 1.5
+    years:
+      introduced: 2025
+    production:
+      series_total: 30
+      note: Sellita base with in-house independent jumping hour, sold out on launch day
+    status: sold_out
+  - name: Series 2
+    calibre: RD01
+    years:
+      introduced: 2026
+    production:
+      series_total: 20
+      note: in-house mainplates and bridges around an ETA 6498 gear train, balance inclined at 20 degrees
+    prices:
+      - text: excluding taxes
+        amount: 7500
+        currency: USD
+    status: sold_out
+  - name: Series Zero
+    years:
+      introduced: 2027
+    production:
+      series_total: 30
+      note: in-house zero-reset seconds modification on a Sellita automatic
+    status: current
+sources:
+  - https://www.zltdwatches.com/series-zero
+  - https://independentwatchmaking.com/makers/zltd-watches/
+  - https://www.hautetime.com/an-inclined-balance-wheel-complication-for-under-10000/
+last_verified: '2026-12-30'
+added: '2026-12-30'
+updated: '2026-12-30'
+body: |-
+  ZLTD is Z.L. Toh in Singapore and Rafal Dzwonek in Calgary, two enthusiasts turned makers who machine movement components in-house on CNC machines they designed and built themselves, with traditional hand finishing.
+
+  Series 1.5 added an in-house independent jumping hour to a Sellita base and sold all 30 pieces on launch day in July 2025. Series 2 goes further: the RD01 movement, developed over twelve months around an ETA 6498 gear train with in-house mainplates and bridges and a balance inclined at 20 degrees, 20 pieces at USD 7,500 excluding taxes, all spoken for. Series Zero follows for 2027.
+
+  Why Tier D and A3-3.5 / M3-3.5: the cheapest true early entry in this cohort, with real in-house modification and hand finishing rather than a bought-in movement in a nice case. It sits closest to microbrand territory of anything here; the trajectory, own CNC, own bridges, inclined balance, is what earns the place.

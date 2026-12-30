@@ -1,0 +1,49 @@
+slug: stefan-ketelaars
+name: Stefan Ketelaars
+type: individual
+people:
+  - Stefan Ketelaars
+aliases:
+  - Ketelaars Watches
+tier: D
+scores:
+  A: [3, 3.5]
+  M: [3.5, 4]
+status: active
+location: Waalre
+country: Netherlands
+founded: 2017
+movement_making: partial
+instagram: ketelaarswatches
+price:
+  text: 'Current range EUR 7,500 to EUR 65,000 before tax; orders reportedly closed'
+models:
+  - name: 3D Terra Nova
+    production:
+      note: Sellita SW210 base
+    prices:
+      - text: from, before tax
+        amount: 7500
+        currency: EUR
+    status: current
+  - name: Terra Luna
+    years:
+      introduced: 2026
+    production:
+      note: movement described as entirely developed and manufactured in-house after nine years
+    prices:
+      - text: from, before tax
+        amount: 65000
+        currency: EUR
+    status: current
+sources:
+  - https://independentwatchmaking.com/makers/stefan-ketelaars/
+last_verified: '2026-12-30'
+added: '2026-12-30'
+updated: '2026-12-30'
+body: |-
+  Stefan Ketelaars is a self-taught Dutch engineer running a one-man atelier in Waalre since 2017, building some of his own CNC machines. Early models heavily modified Unitas 6497/6498 movements with a flying regulator, dial-side balance and hand-engraved, lacquered 24-hour globe, at historically accessible prices.
+
+  The current range runs from the Sellita-based 3D Terra Nova at EUR 7,500 before tax to the Terra Luna at EUR 65,000, whose movement is described as entirely developed and manufactured in-house after nine years and more than 4,000 hours. Orders were reportedly closed due to demand and capacity.
+
+  Why Tier D and A3-3.5 / M3.5-4: a genuine one-man handmade story at accessible money. The scores reflect the base-movement range today; the Terra Luna is the authorship step-change to watch, and would lift A towards 4 if it delivers as described.

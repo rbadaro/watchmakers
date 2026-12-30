@@ -1,0 +1,41 @@
+slug: rudis-sylva
+name: Rudis Sylva
+type: brand
+people:
+  - Jacky Epitaux
+  - Laurent Frésard
+  - Fabrice Thueler
+tier: C
+scores:
+  A: [4.5, 5]
+  M: 4
+status: active
+location: Les Bois
+country: Switzerland
+founded: 2006
+movement_making: partial
+production_per_year: [10, 15]
+instagram: rudissylva
+price:
+  text: 'RS23 titanium CHF 80,000; rose gold about CHF 90,000 to 95,000'
+models:
+  - name: RS23
+    production:
+      note: Harmonious Oscillator, only 7 components bought in
+    prices:
+      - text: titanium
+        amount: 80000
+        currency: CHF
+    status: current
+sources:
+  - https://thetimeproduction.com/rudis-sylva-rs23-watch-review/
+  - https://watchdbx.com/brands/rudis-sylva/history
+last_verified: '2026-12-30'
+added: '2026-12-30'
+updated: '2026-12-30'
+body: |-
+  Rudis Sylva was founded in Les Bois in 2006 by Jacky Epitaux with Laurent Frésard and Fabrice Thueler, first deliveries in 2010. The watches are built around the patented Harmonious Oscillator: two toothed balance wheels meshing with opposed hairsprings, cancelling gravity effects simultaneously rather than over a tourbillon rotation, developed with Finnish complication specialist Mika Rissanen.
+
+  Only seven components are bought in. Bridges, balances, gears, screws and pinions are produced in its partner factory, with guilloché, engraving and grand feu enamel by regional craftspeople. Output is about 10 to 15 watches a year; the RS23 is CHF 80,000 in titanium.
+
+  Why Tier C and A4.5-5 / M4: genuine blank-sheet invention and tiny output, but 20 years old and priced as established haute horlogerie. Index completeness, not early entry.

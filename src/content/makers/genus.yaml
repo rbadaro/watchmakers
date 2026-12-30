@@ -1,0 +1,46 @@
+slug: genus
+name: Genus
+type: atelier
+people:
+  - Sébastien Billières
+  - Catherine Henry
+tier: C
+scores:
+  A: 5
+  M: 4
+status: active
+location: Plan-les-Ouates, Geneva
+country: Switzerland
+founded: 2018
+movement_making: partial
+instagram: genuswatches
+price:
+  text: 'From about CHF 140,650; bespoke, very limited annual production'
+models:
+  - name: GNS1.2
+    calibre: 160W-1.2
+    production:
+      note: 390 to 418 components, hours and ten-minute intervals shown by orbiting elements
+    prices:
+      - text: from
+        amount: 140650
+        currency: CHF
+    status: current
+awards:
+  - year: 2019
+    name: Grand Prix d'Horlogerie de Genève
+    result: Mechanical Exception Prize winner
+    models:
+      - GNS1.2
+sources:
+  - https://quillandpad.com/2019/08/18/introducing-genus-gns1-2-by-sebastien-billieres-a-serpentine-turning-point-in-horological-indications-with-lume-video/
+  - https://en.worldtempus.com/article/industry-news/people-and-interviews/genus-sebastien-billieres-the-free-spirit-of-watchmaking-28838.html
+last_verified: '2026-12-30'
+added: '2026-12-30'
+updated: '2026-12-30'
+body: |-
+  Genus was founded in Plan-les-Ouates in 2018 by master watchmaker Sébastien Billières, formerly of Roger Dubuis, Urwerk and Svend Andersen's workshop, with Catherine Henry. It won the GPHG Mechanical Exception prize in its first year, 2019.
+
+  The GNS1.2 calibre 160W-1.2 runs to 390 to 418 components, created and manufactured in their Geneva workshop, showing hours and ten-minute intervals by orbiting elements rather than hands. Prices start around CHF 140,650, bespoke and customisable, in very limited numbers.
+
+  Why Tier C and A5 / M4: maximum movement authorship, but GPHG-winning and six-figure since 2019. Discovered long ago; included because it was absent from the index.
